@@ -36,4 +36,56 @@ body h1, body h2, body h3, body h4, body h5, body h6 {
   left: 50%;
   transform: translateX(-50%);
   opacity: 1;
+}
+
+/*responsivt billede*/
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(5, 1); /*5 kolonner, en freksion*/
+  grid-auto-rows: minmax(50px, auto); /*Ved brug af minmax sikrer vi en minimumsstørrelse af vores gridelementer og ved auto sikrer vi at boxen tilpasser sig efter dens indhold*/
+}
+
+/*Navigation*/
+header {
+  grid-column: 1/6;
+  background-color: #fff;
+  border-bottom: 4px solid #388071;
+}
+
+nav {
+  height: 4em;
+  padding: 1em;
+  /*$justify og $align er lokale variabler koblet til vores flex mixin. De er parametre/variabler som kan ændres, når vores mixin kaldes.*/
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav img {
+  width: 70px;
+}
+nav #bars {
+  display: none;
+}
+nav ul {
+  list-style-type: none;
+  /*$justify og $align er lokale variabler koblet til vores flex mixin. De er parametre/variabler som kan ændres, når vores mixin kaldes.*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav a {
+  color: #333;
+  padding: 0.5em;
+  margin: 0.5em;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+nav a:hover, nav .active {
+  color: #388071;
 }/*# sourceMappingURL=style.css.map */
