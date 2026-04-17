@@ -1,0 +1,6 @@
+@use 'partial'; /*Vores partial fil hentes ind som et modul. Det gør det muligt for os at hente variabler, mixins og funktioner i andre filer*/
+
+body{
+    box-sizing: border-box;
+    margin: 0;
+}
